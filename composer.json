@@ -1,0 +1,12 @@
+{
+    "name": "nguemoue/zeroe",
+    "description": "Le == qui authentifie un autre mot de passe. md5(\"240610708\") == md5(\"QNKCDZO\") vaut true, même en PHP 8. CLI PHP, zéro dépendance.",
+    "type": "project",
+    "license": "MIT",
+    "require": {
+        "php": ">=8.1"
+    },
+    "bin": [
+        "zeroe.php"
+    ]
+}
